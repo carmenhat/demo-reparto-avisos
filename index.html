@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Demo reparto de avisos</title>
+<meta name="description" content="Demo interactiva: un reparto de avisos que no adivina, con una gestoría inventada. Interactive demo of notice routing, with a made-up firm." />
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="band"><div class="inner">
+  <div class="top"><p class="soft" data-t="tag"></p>
+    <div class="switch" role="group" aria-label="Idioma / Language"><button data-language="es" lang="es">Español</button><button data-language="en" lang="en">English</button></div></div>
+  <h1 data-t="title"></h1><p class="lead" data-t="lead"></p>
+</div></header>
+<main>
+  <section class="band main-band"><div class="inner card">
+    <div class="bar-top"><button id="run" class="primary"></button><p id="status" aria-live="polite"></p></div>
+    <div class="board"><div id="inbox"></div><div id="lanes"></div></div>
+    <div id="detail" aria-live="polite" hidden></div>
+  </div></section>
+  <section class="band"><div class="inner">
+    <h2 data-t="dirTitle"></h2><p class="text" data-t="dirLead"></p>
+    <div class="tries"><button data-try="aurora|aliases|Aurora Obrador" data-t="tryAlias"></button><button data-try="aurora|lead|" data-t="tryLead"></button><button data-try="olmo|lead|Lucía" data-t="tryOlmo"></button></div>
+    <p id="change" aria-live="polite"></p>
+    <details id="whole"><summary data-t="whole"></summary><table id="directory"></table></details>
+  </div></section>
+  <section class="band tint"><div class="inner">
+    <h2 data-t="waitTitle"></h2><p class="text" data-t="waitLead"></p>
+    <div class="wait">
+      <div id="pair"></div>
+      <div>
+        <p class="ask" data-t="when"></p>
+        <div class="switch" role="group"><button data-arrival="before"></button><button data-arrival="next"></button><button data-arrival="late"></button></div>
+        <div id="track" aria-hidden="true"></div>
+        <label for="hour"><span id="passed"></span><input id="hour" type="range" min="0" max="72" step="1" /></label>
+        <div id="outcome"></div>
+        <p id="without"></p>
+      </div>
+    </div>
+  </div></section>
+  <section class="band fail-band"><div class="inner">
+    <h2 data-t="failTitle"></h2><p class="text" data-t="failLead"></p>
+    <div class="fails">
+      <div class="card"><h3 data-t="subjectTitle"></h3><p data-t="subjectText"></p>
+        <label for="subject"><span data-t="subjectLabel"></span><input id="subject" type="text" value="Factura mensual 5983" autocomplete="off" spellcheck="false" /></label><dl class="versus" id="subject-result"></dl></div>
+      <div class="card"><h3 data-t="batchTitle"></h3><p data-t="batchText"></p>
+        <label for="copies"><span><span data-t="batchLabel"></span>: <output id="copies-value" for="copies"></output></span><input id="copies" type="range" min="1" max="6" value="4" /></label><dl class="versus" id="copies-result"></dl></div>
+    </div>
+  </div></section>
+  <section class="band"><div class="inner">
+    <h2 data-t="howTitle"></h2><div id="how"></div>
+    <div class="foot soft"><p data-t="foot"></p><p><a href="https://github.com/carmenhat/demo-reparto-avisos" data-t="code"></a></p></div>
+  </div></section>
+</main>
+<noscript>Esta demo necesita JavaScript. This demo needs JavaScript.</noscript>
+<script src="src/route.js"></script>
+<script src="src/office.js"></script>
+<script src="src/failures.js"></script>
+<script src="src/texts.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
