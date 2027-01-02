@@ -47,7 +47,7 @@
     before: 'Antes', now: 'Ahora', yes: 'Lo reparte', no: 'No lo reconoce', delivered: (n) => (n === 1 ? '1 entregado' : `${n} entregados`),
     howTitle: 'Lo que hay detrás',
     how: [['Reglas, no IA', 'Aquí un «casi seguro» no vale. Las reglas dan siempre el mismo resultado, y se puede explicar.'], ['La duda lleva su motivo', 'Lo que va a una persona dice qué se probó y dónde se paró. No hay que empezar de cero.'], ['Lo aprendido se queda', 'Los otros nombres se guardan aparte del directorio. Cuando el directorio se renueva, no se pierden.']],
-    foot: 'Escrita desde cero. No contiene código, datos ni nombres de ninguna empresa.', code: 'Ver el código en GitHub',
+    foot: 'Escrita desde cero. No contiene código, datos ni nombres de ninguna empresa.', code: 'Ver el código en GitHub', more: 'Más demos y proyectos',
   };
   const en = {
     docTitle: 'Demo: notice routing',
@@ -96,7 +96,7 @@
     before: 'Before', now: 'Now', yes: 'Routed', no: 'Not recognised', delivered: (n) => `${n} delivered`,
     howTitle: 'What’s behind it',
     how: [['Rules, not AI', '“Almost certain” isn’t good enough here. Rules always give the same result, and it can be explained.'], ['Doubts come with a reason', 'Whatever goes to a person says what was tried and where it stopped. Nobody starts from scratch.'], ['What’s learned stays', 'The other names are kept apart from the directory. When the directory is refreshed, they aren’t lost.']],
-    foot: 'Built from scratch. It contains no code, data or names from any company.', code: 'See the code on GitHub',
+    foot: 'Built from scratch. It contains no code, data or names from any company.', code: 'See the code on GitHub', more: 'More demos and projects',
   };
   const Texts = { es, en };
   if (typeof module !== 'undefined') module.exports = Texts;

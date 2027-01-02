@@ -135,6 +135,7 @@
   function render() {
     t = window.Texts[language];
     document.documentElement.lang = language;
+    document.getElementById('more').href = `https://carmenhat.github.io/#${language}`;
     document.title = t.docTitle;
     document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = t[el.dataset.t]; });
     document.querySelectorAll('[data-language]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.language === language));
